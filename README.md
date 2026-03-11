@@ -114,7 +114,7 @@ Automatic inventory reporting included:
 
 | File | Description |
 |---|---|
-| [`manageengine-report.pdf`](manageengine-report.pdf) | Full lab report with configuration details and evidence |
+| [`manageengine-report.pdf`](ManageEngine-report.pdf) | Full lab report with configuration details and evidence |
 
 > **Note:** PDF files will download rather than preview directly on GitHub.
 
